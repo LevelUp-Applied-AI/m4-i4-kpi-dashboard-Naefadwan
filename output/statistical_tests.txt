@@ -1,0 +1,6 @@
+anova_category_line_revenue
+{'test_statistic': 60.37926254101897, 'p_value': 1.6286007206141936e-55, 'interpretation': 'Reject H0: average line-item revenue differs by category.'}
+
+trend_monthly_revenue
+{'slope': 58.14602683178535, 'intercept': 2211.397660818713, 'r_squared': 0.1648702471382313, 'p_value': 0.09453487194061751, 'std_err': 32.716428431148046, 'interpretation': 'No significant linear monthly revenue trend detected.'}
+
